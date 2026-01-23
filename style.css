@@ -499,7 +499,7 @@ p {
 
 /* Responsive Design */
 @media (max-width: 576px) {
-  .menu ,.btn{
+  .menu , .hide-menu{
     display: none;
   }
 .hero-section .rounded-mic-parent span {
