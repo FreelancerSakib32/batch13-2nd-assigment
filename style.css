@@ -540,7 +540,7 @@ p {
     .footer-social {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    padding-left: 10%;
+    padding-left: 15%;
   }
   .site-footer {
     background-size: cover;
