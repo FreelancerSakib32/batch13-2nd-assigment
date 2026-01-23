@@ -495,6 +495,9 @@ p {
 
 /* Responsive Design */
 @media (max-width: 576px) {
+  .menu ,.btn{
+    display: none;
+  }
 .hero-section .rounded-mic-parent span {
   left: 60%;
 }
@@ -528,4 +531,16 @@ p {
     background-size: cover;
     background-position: center;
   }
+}
+/* medium screen rensponsive */
+@media screen and (min-width: 576px) and (max-width: 992px) {
+  .hamburger-menu{
+    display: none;
+  }
+}
+/* large screen rensponsive */
+@media (min-width: 992px) {
+   .hamburger-menu{
+    display: none;
+  } 
 }
