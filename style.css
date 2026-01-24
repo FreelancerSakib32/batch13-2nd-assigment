@@ -184,6 +184,25 @@ nav {
   left: 53%;
   border: none;
 }
+.pulse {
+  display: inline-block;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
 .hero-text {
   display: flex;
   flex-direction: column;
@@ -538,9 +557,12 @@ p {
     justify-content: center;
   }
     .footer-social {
-    display: grid;
+    /* display: grid;
     grid-template-columns: repeat(2, 1fr);
-    padding-left: 15%;
+    padding-left: 15%; */
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 105px;
   }
   .site-footer {
     background-size: cover;
